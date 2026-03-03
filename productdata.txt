@@ -1,0 +1,6 @@
+ProductID,ProductName,Category,SubCategory,CostPrice
+P101,Laptop,Electronics,Computers,900
+P102,Tablet,Electronics,Mobile Devices,600
+P103,Mouse,Electronics,Accessories,20
+P104,Office Chair,Furniture,Seating,200
+P105,Desk,Furniture,Tables,100
